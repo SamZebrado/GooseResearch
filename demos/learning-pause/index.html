@@ -6,8 +6,43 @@
 /* A single sidebar, shared by date browsing and local export. */
 .workspace{display:grid;grid-template-columns:240px minmax(0,1fr);gap:18px;margin:28px 0;align-items:start}.workspace-toolbar{grid-column:1/-1}.workspace-toolbar button{margin:0}.workspace aside{padding:20px;background:#edf1ea;border:1px solid #d7dfd6;border-radius:16px}.workspace aside h2{font-size:20px;margin-top:0}.workspace aside button{width:100%;margin-right:0}.workspace-main{min-width:0;display:grid;gap:18px}.workspace-main section{margin:0;min-width:0}.workspace-main h2{margin-top:0}.workspace.is-collapsed{grid-template-columns:minmax(0,1fr)}.workspace select{min-width:0}.workspace-main input,.workspace-main textarea{min-width:0}input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid #d28b20;outline-offset:3px}@media(max-width:700px){.workspace{grid-template-columns:minmax(0,1fr)}.workspace aside{width:100%}.workspace aside select{width:100%}.workspace-toolbar button{min-height:44px}}
 .forecast-demo dl{margin-bottom:0}.forecast-demo dt{font-weight:700}.forecast-demo dd{margin:0 0 12px;color:var(--muted)}.forecast-demo dd:last-child{margin-bottom:0}
+
+/* Standalone, empty player demonstration. No music source or storage. */
+.demo-headline{display:grid;grid-template-columns:minmax(0,1fr) minmax(248px,292px);gap:clamp(16px,3vw,34px);align-items:start}
+.demo-headline>h1{margin-top:25px;margin-bottom:18px}
+.demo-player{min-width:0;margin-top:24px;border:1px solid #cbd8ce;border-radius:14px;background:#fff;padding:8px 11px;color:var(--ink);font-size:13px;line-height:1.35}
+.demo-player-shell{display:grid;grid-template-columns:44px minmax(0,1fr);column-gap:8px;align-items:start}
+.demo-player-control[disabled]{margin:0;width:44px;min-height:44px;padding:0;display:inline-grid;place-items:center;background:#edf2ed;border:1px solid #cbd8ce;border-radius:9px;color:#526b62;cursor:not-allowed}
+.demo-player-control svg{width:14px;height:14px;fill:currentColor}
+.demo-player-list{min-width:0}
+.demo-player-list summary{display:flex;min-height:44px;align-items:center;justify-content:space-between;gap:5px;color:var(--green);cursor:pointer;overflow-wrap:anywhere;list-style:none}
+.demo-player-list summary::-webkit-details-marker{display:none}
+.demo-player-list summary:focus-visible{outline:3px solid #d28b20;outline-offset:2px;border-radius:4px}
+.demo-player-list summary span:first-child{font-weight:700}
+.demo-player-list-label{display:flex;align-items:center;gap:4px;color:var(--muted);flex-shrink:0}
+.demo-player-chevron{width:11px;height:11px;fill:none;stroke:currentColor;stroke-width:1.5}
+.demo-player-list[open] .demo-player-chevron{transform:rotate(180deg)}
+.demo-player-empty{margin:0 0 7px;padding:7px 8px;border-radius:7px;background:#edf3eb;color:var(--muted)}
+.demo-player-progress{display:flex;align-items:center;gap:6px;margin:3px 0 0;color:#526b62;font-size:11px;font-variant-numeric:tabular-nums}
+.demo-player-progress svg{width:100%;min-width:0;flex:1;height:6px;display:block;fill:#d6e2d8}
+.demo-player-note{margin:5px 0 0;color:var(--muted);font-size:11px;line-height:1.35}
+@media(max-width:700px){.demo-headline{grid-template-columns:minmax(0,1fr);gap:2px}.demo-headline>h1{margin-bottom:8px}.demo-player{width:100%;max-width:370px;margin:0 0 8px}}
 </style></head><body><nav style="display:flex;justify-content:flex-end;margin:0 0 12px" aria-label="语言"><a href="index.en.html" lang="en" hreflang="en" style="padding:8px 14px;border:1px solid currentColor;border-radius:7px;background:white;text-decoration:none;font-weight:700">English</a></nav><main><header><a href="../../index.html">← GooseResearch</a><span class="eyebrow">FICTIONAL ALIEN RESEARCH · LOCAL DEMO</span></header>
-<h1>学习之后，<br>给自己一个停顿。</h1><p class="lead">不急着开始下一件事。先自然呼吸，看看身体和周围，感谢自己的投入，也记住别人的帮助。再留一句弹幕：刚学了什么，用了多久。</p>
+<div class="demo-headline"><h1>学习之后，<br>给自己一个停顿。</h1>
+
+<aside class="demo-player" aria-label="音乐播放器演示">
+  <div class="demo-player-shell">
+    <button class="demo-player-control" type="button" aria-label="播放或暂停（没有音乐）" title="播放或暂停（没有音乐）" disabled><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.4v11.2L13 8 4 2.4Z"/></svg></button>
+    <details class="demo-player-list">
+      <summary><span>暂无音乐</span><span class="demo-player-list-label">歌单<svg class="demo-player-chevron" viewBox="0 0 12 12" aria-hidden="true"><path d="m2 4.5 4 4 4-4"/></svg></span></summary>
+      <p class="demo-player-empty">歌单为空。</p>
+    </details>
+  </div>
+  <div class="demo-player-progress" aria-hidden="true"><span>0:00</span><svg viewBox="0 0 120 6" preserveAspectRatio="none"><rect width="120" height="6" rx="3"/></svg><span>0:00</span></div>
+  <p class="demo-player-note">本演示不提供音乐，请自行寻找并存档。</p>
+</aside>
+</div>
+<p class="lead">不急着开始下一件事。先自然呼吸，看看身体和周围，感谢自己的投入，也记住别人的帮助。再留一句弹幕：刚学了什么，用了多久。</p>
 <p class="notice"><strong>公开模板，不是真实私人站。</strong>全部初始记录均为独立虚构的外星研究示例，没有真实人物、日期或日记。这里只演示记录方式，不承诺改善健康或学习效果。</p>
 <section aria-labelledby="pause-title"><h2 id="pause-title">01 · 停一下，再记一条</h2><p>让呼吸保持自然，留意一下肩膀、脚下和周围。可以感谢自己完成了一小段，也感谢提供帮助的人；没有想写的内容也可以跳过。</p>
 <form id="entry"><label for="topic">学习内容（请只试填虚构内容）</label><input id="topic" maxlength="160" required value="整理外星云朵的三种发光方式"><label for="minutes">实际学习分钟数</label><input id="minutes" type="number" min="0.5" max="480" step="0.5" value="20" required><label for="thanks">觉察与感谢（选填）</label><textarea id="thanks" maxlength="300">谢谢自己认真看完一小节，也谢谢虚构的星际图书员提供示意图。</textarea><button type="submit">记下一条示例弹幕</button><p class="small">请勿在公开演示输入私人记录。本页只使用内存，不读取浏览器已有数据、不上传内容；刷新或关闭即丢失试填内容。</p></form><p id="status" role="status" aria-live="polite"></p></section>
@@ -66,6 +101,20 @@ $('export').addEventListener('click',()=>{const payload={schema:'goose-learning-
 setSidebar(!matchMedia('(max-width:700px)').matches);
 
 $('undo').addEventListener('click',()=>{if(entries.length>base.length){entries.pop();render();$('status').textContent='已撤回最后一条试填。';}});render();
+
+// Space is reserved for a ready track, and never for typing or native controls.
+window.addEventListener('keydown', (event) => {
+  if (event.defaultPrevented || event.isComposing || event.keyCode===229 || event.repeat || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey || (event.code!=='Space' && event.key!==' ')) return;
+  const nativeControl='input,textarea,select,button,summary,a[href],audio[controls],video[controls],[role~="textbox"],[role~="searchbox"],[role~="combobox"],[role~="spinbutton"],[role~="button"],[role~="slider"],[role~="switch"],[role~="checkbox"],[role~="tab"],[role~="listbox"],[role~="menuitem"]';
+  for (const node of event.composedPath()) {
+    if (node instanceof HTMLElement && (node.isContentEditable || node.matches(nativeControl))) return;
+  }
+  const track=document.querySelector('.demo-player audio[data-demo-track]');
+  if (!(track instanceof HTMLMediaElement) || !track.currentSrc || track.error || track.readyState<HTMLMediaElement.HAVE_METADATA) return;
+  event.preventDefault();
+  if (track.paused || track.ended) void track.play().catch(()=>{});
+  else track.pause();
+});
 </script></body></html>
 
 

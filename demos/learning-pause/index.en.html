@@ -4,8 +4,43 @@
 [hidden]{display:none!important}:root{color-scheme:light;--ink:#233c36;--muted:#526b62;--green:#235d4d;--paper:#f7f5ee}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.7 system-ui,sans-serif}main{max-width:980px;margin:auto;padding:28px 22px 64px}a{color:var(--green)}header{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}h1{font-size:clamp(32px,6vw,56px);line-height:1.2;margin-bottom:18px}h2{font-size:24px}.eyebrow{letter-spacing:.1em;color:var(--muted);font-size:13px}.lead{max-width:720px}.notice{border-left:4px solid #c79039;padding:12px 18px;background:#fff8e5}.grid{display:grid;grid-template-columns:1.1fr 1fr;gap:22px;margin:28px 0}section{background:#fff;padding:24px;border:1px solid #d7dfd6;border-radius:20px}label{display:block;margin:12px 0 4px}input,textarea,select,button{font:inherit}input,textarea,select{width:100%;padding:10px;border:1px solid #8da399;border-radius:8px;background:white;color:var(--ink)}textarea{min-height:72px}button,.download{display:inline-block;padding:10px 16px;border:1px solid var(--green);border-radius:10px;background:var(--green);color:white;cursor:pointer;margin:12px 8px 0 0;text-decoration:none}button.secondary{background:white;color:var(--green)}button:focus-visible,a:focus-visible{outline:3px solid #d28b20;outline-offset:4px}.bubble{padding:14px 18px;border-radius:16px;background:#edf3eb;margin:14px 0;overflow-wrap:anywhere}.bubble p{margin:6px 0}.meta{font-size:14px;color:var(--muted)}.total{font-size:25px;font-weight:700}#records{max-height:540px;overflow:auto}.small{font-size:14px}.full{margin-top:22px}ol{padding-left:24px}@media(max-width:700px){.grid{grid-template-columns:1fr}main{padding:20px 14px}section{padding:20px}}@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
 .workspace{display:grid;grid-template-columns:240px minmax(0,1fr);gap:18px;margin:28px 0;align-items:start}.workspace-toolbar{grid-column:1/-1}.workspace-toolbar button{margin:0}.workspace aside{padding:20px;background:#edf1ea;border:1px solid #d7dfd6;border-radius:16px}.workspace aside h2{font-size:20px;margin-top:0}.workspace aside button{width:100%;margin-right:0}.workspace-main{min-width:0;display:grid;gap:18px}.workspace-main section{margin:0;min-width:0}.workspace-main h2{margin-top:0}.workspace.is-collapsed{grid-template-columns:minmax(0,1fr)}.workspace select{min-width:0}.workspace-main input,.workspace-main textarea{min-width:0}input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid #d28b20;outline-offset:3px}@media(max-width:700px){.workspace{grid-template-columns:minmax(0,1fr)}.workspace aside{width:100%}.workspace aside select{width:100%}.workspace-toolbar button{min-height:44px}}
 .forecast-demo dl{margin-bottom:0}.forecast-demo dt{font-weight:700}.forecast-demo dd{margin:0 0 12px;color:var(--muted)}.forecast-demo dd:last-child{margin-bottom:0}
+
+/* Standalone, empty player demonstration. No music source or storage. */
+.demo-headline{display:grid;grid-template-columns:minmax(0,1fr) minmax(248px,292px);gap:clamp(16px,3vw,34px);align-items:start}
+.demo-headline>h1{margin-top:25px;margin-bottom:18px}
+.demo-player{min-width:0;margin-top:24px;border:1px solid #cbd8ce;border-radius:14px;background:#fff;padding:8px 11px;color:var(--ink);font-size:13px;line-height:1.35}
+.demo-player-shell{display:grid;grid-template-columns:44px minmax(0,1fr);column-gap:8px;align-items:start}
+.demo-player-control[disabled]{margin:0;width:44px;min-height:44px;padding:0;display:inline-grid;place-items:center;background:#edf2ed;border:1px solid #cbd8ce;border-radius:9px;color:#526b62;cursor:not-allowed}
+.demo-player-control svg{width:14px;height:14px;fill:currentColor}
+.demo-player-list{min-width:0}
+.demo-player-list summary{display:flex;min-height:44px;align-items:center;justify-content:space-between;gap:5px;color:var(--green);cursor:pointer;overflow-wrap:anywhere;list-style:none}
+.demo-player-list summary::-webkit-details-marker{display:none}
+.demo-player-list summary:focus-visible{outline:3px solid #d28b20;outline-offset:2px;border-radius:4px}
+.demo-player-list summary span:first-child{font-weight:700}
+.demo-player-list-label{display:flex;align-items:center;gap:4px;color:var(--muted);flex-shrink:0}
+.demo-player-chevron{width:11px;height:11px;fill:none;stroke:currentColor;stroke-width:1.5}
+.demo-player-list[open] .demo-player-chevron{transform:rotate(180deg)}
+.demo-player-empty{margin:0 0 7px;padding:7px 8px;border-radius:7px;background:#edf3eb;color:var(--muted)}
+.demo-player-progress{display:flex;align-items:center;gap:6px;margin:3px 0 0;color:#526b62;font-size:11px;font-variant-numeric:tabular-nums}
+.demo-player-progress svg{width:100%;min-width:0;flex:1;height:6px;display:block;fill:#d6e2d8}
+.demo-player-note{margin:5px 0 0;color:var(--muted);font-size:11px;line-height:1.35}
+@media(max-width:700px){.demo-headline{grid-template-columns:minmax(0,1fr);gap:2px}.demo-headline>h1{margin-bottom:8px}.demo-player{width:100%;max-width:370px;margin:0 0 8px}}
 </style></head><body><main><header><a href="../../index.en.html">← GooseResearch</a><span class="eyebrow">FICTIONAL ALIEN RESEARCH · LOCAL DEMO</span><a href="index.html" lang="zh-CN" hreflang="zh-CN" style="margin-left:auto;font-weight:650;border:1px solid currentColor;border-radius:8px;padding:2px 10px;text-decoration:none">简体中文</a></header>
-<h1>Give yourself a moment<br>after learning.</h1><p class="lead">You don’t have to start the next thing right away. Breathe naturally and notice how you feel and what’s around you. Acknowledge your effort and the help you received. Then leave a quick note: what did you learn, and how long did you spend?</p>
+<div class="demo-headline"><h1>Give yourself a moment<br>after learning.</h1>
+
+<aside class="demo-player" aria-label="Music player demo">
+  <div class="demo-player-shell">
+    <button class="demo-player-control" type="button" aria-label="Play or pause (no music available)" title="Play or pause (no music available)" disabled><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.4v11.2L13 8 4 2.4Z"/></svg></button>
+    <details class="demo-player-list">
+      <summary><span>No track loaded</span><span class="demo-player-list-label">Playlist<svg class="demo-player-chevron" viewBox="0 0 12 12" aria-hidden="true"><path d="m2 4.5 4 4 4-4"/></svg></span></summary>
+      <p class="demo-player-empty">The playlist is empty.</p>
+    </details>
+  </div>
+  <div class="demo-player-progress" aria-hidden="true"><span>0:00</span><svg viewBox="0 0 120 6" preserveAspectRatio="none"><rect width="120" height="6" rx="3"/></svg><span>0:00</span></div>
+  <p class="demo-player-note">This demo provides no music. Find and archive your own tracks.</p>
+</aside>
+</div>
+<p class="lead">You don’t have to start the next thing right away. Breathe naturally and notice how you feel and what’s around you. Acknowledge your effort and the help you received. Then leave a quick note: what did you learn, and how long did you spend?</p>
 <p class="notice"><strong>This is a public template, not a private journal.</strong> Every sample comes from a fictional alien research project and contains no real people, dates, or journal entries. The demo shows a way to keep notes; it does not promise better health or learning outcomes.</p>
 <section aria-labelledby="pause-title"><h2 id="pause-title">01 · Pause, then make a note</h2><p>Breathe naturally. Notice your shoulders, your feet, and what’s around you. You might thank yourself for finishing a small step or thank someone who helped. It’s fine to skip this.</p>
 <form id="entry"><label for="topic">What you studied (fictional entries only)</label><input id="topic" maxlength="160" required value="Sort alien clouds by three ways they glow"><label for="minutes">Actual study time in minutes</label><input id="minutes" type="number" min="0.5" max="480" step="0.5" value="20" required><label for="thanks">What you noticed or appreciated (optional)</label><textarea id="thanks" maxlength="300">I’m glad I read a whole section carefully. Thanks to the fictional interstellar librarian for the diagram.</textarea><button type="submit">Add a sample note</button><p class="small">Don’t enter private notes in this public demo. Entries live only in memory. The page neither reads existing browser data nor uploads anything. Reloading or closing it clears your entries.</p></form><p id="status" role="status" aria-live="polite"></p></section>
@@ -61,4 +96,18 @@ $('day-filter').addEventListener('change',render);
 $('export').addEventListener('click',()=>{const payload={schema:'goose-learning-pause-demo-v1',fictional:true,exportedAt:new Date().toISOString(),entries:entries.map(e=>({...e}))};const url=URL.createObjectURL(new Blob([JSON.stringify(payload,null,2)],{type:'application/json'}));const a=document.createElement('a');a.href=url;a.download='learning-pause-fictional-demo.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);$('export-status').textContent='Downloaded all samples from this session. Nothing was uploaded.';});
 setSidebar(!matchMedia('(max-width:700px)').matches);
 $('undo').addEventListener('click',()=>{if(entries.length>base.length){entries.pop();render();$('status').textContent='Undid the last sample entry.';}});render();
+
+// Space is reserved for a ready track, and never for typing or native controls.
+window.addEventListener('keydown', (event) => {
+  if (event.defaultPrevented || event.isComposing || event.keyCode===229 || event.repeat || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey || (event.code!=='Space' && event.key!==' ')) return;
+  const nativeControl='input,textarea,select,button,summary,a[href],audio[controls],video[controls],[role~="textbox"],[role~="searchbox"],[role~="combobox"],[role~="spinbutton"],[role~="button"],[role~="slider"],[role~="switch"],[role~="checkbox"],[role~="tab"],[role~="listbox"],[role~="menuitem"]';
+  for (const node of event.composedPath()) {
+    if (node instanceof HTMLElement && (node.isContentEditable || node.matches(nativeControl))) return;
+  }
+  const track=document.querySelector('.demo-player audio[data-demo-track]');
+  if (!(track instanceof HTMLMediaElement) || !track.currentSrc || track.error || track.readyState<HTMLMediaElement.HAVE_METADATA) return;
+  event.preventDefault();
+  if (track.paused || track.ended) void track.play().catch(()=>{});
+  else track.pause();
+});
 </script></body></html>
