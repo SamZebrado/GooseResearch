@@ -23,6 +23,8 @@ Status describes the author's current use, not a quality certification. Public e
 - [`agentic-engineering/`](agentic-engineering/) — reviewing and governing AI-assisted implementation work.
 - [`skills/three-provinces-six-ministries/SKILL.md`](skills/three-provinces-six-ministries/SKILL.md) — 实验性的三省六部协作审议：[独立 demo](skills/three-provinces-six-ministries.html)。中书起草、门下审核、尚书调度，六部与翰林院按需参与；不自动安装或执行。
 - [`skills/message-priority-hearts/SKILL.md`](skills/message-priority-hearts/SKILL.md) — 用 💙 标日常回复、♥️ 标需要留意的消息；不改变通知或权限。
+- [办实事](skills/deliver-real-work/SKILL.md) — 能做的继续做，真需决定当轮问，到原位置验收。
+- [说人话](skills/objection-with-next-step/SKILL.md) — 把结论、证据和下一步说清楚。
 - [`research-engineering/`](research-engineering/) — reproducibility, model-fitting, evidence, and scientific-software practice.
 - [共享算力集群：自动执行和巡检怎么闭环](research-engineering/compute-cluster-patrol.md) — 用虚构的冰月苔藓研究讲调度、迁移、验收与清理。
 - [`legacy-matlab-tools/`](legacy-matlab-tools/) — the original MATLAB scripts and demos kept for continuity.
