@@ -31,15 +31,11 @@
 <div class="demo-headline"><h1>学习之后，<br>给自己一个停顿。</h1>
 
 <aside class="demo-player" aria-label="音乐播放器演示">
-  <div class="demo-player-shell">
-    <button class="demo-player-control" type="button" aria-label="播放或暂停（没有音乐）" title="播放或暂停（没有音乐）" disabled><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.4v11.2L13 8 4 2.4Z"/></svg></button>
-    <details class="demo-player-list">
-      <summary><span>暂无音乐</span><span class="demo-player-list-label">歌单<svg class="demo-player-chevron" viewBox="0 0 12 12" aria-hidden="true"><path d="m2 4.5 4 4 4-4"/></svg></span></summary>
-      <p class="demo-player-empty">歌单为空。</p>
-    </details>
-  </div>
-  <div class="demo-player-progress" aria-hidden="true"><span>0:00</span><svg viewBox="0 0 120 6" preserveAspectRatio="none"><rect width="120" height="6" rx="3"/></svg><span>0:00</span></div>
-  <p class="demo-player-note">本演示不提供音乐，请自行寻找并存档。</p>
+<details class="demo-player-list"><summary><span id="demoSong">选择歌曲</span><span class="demo-player-list-label">歌单</span></summary>
+<div id="demoTracks"><button type="button" class="secondary" data-demo-song="https://sam-licensed-demo-audio.sz68634093.chatgpt.site/audio/stranger-alpha.mp3">怪导之歌 · Alpha</button><button type="button" class="secondary" data-demo-song="https://sam-licensed-demo-audio.sz68634093.chatgpt.site/audio/stranger-beta.mp3">怪导之歌 · Beta</button><button type="button" class="secondary" data-demo-song="https://sam-licensed-demo-audio.sz68634093.chatgpt.site/audio/stranger-gamma.mp3">怪导之歌 · Gamma</button><button type="button" class="secondary" data-demo-song="https://sam-licensed-demo-audio.sz68634093.chatgpt.site/audio/qiexuxing-alpha.mp3">落花水流且徐行 · Alpha</button><button type="button" class="secondary" data-demo-song="https://sam-licensed-demo-audio.sz68634093.chatgpt.site/audio/qiexuxing-beta.mp3">落花水流且徐行 · Beta</button></div></details>
+<audio id="demoAudio" data-demo-track controls preload="none" aria-label="试听播放器" style="width:100%;margin-top:5px"></audio>
+<p class="demo-player-note">以上音轨的商用授权由 Sam Zebrado 持有。欢迎试听及非商业转载；未经本人许可，不得用于商用或以转载盈利。</p>
+<p class="demo-player-note" id="demoMusicStatus" role="status"></p>
 </aside>
 </div>
 <p class="lead">不急着开始下一件事。先自然呼吸，看看身体和周围，感谢自己的投入，也记住别人的帮助。再留一句弹幕：刚学了什么，用了多久。</p>
@@ -115,6 +111,8 @@ window.addEventListener('keydown', (event) => {
   if (track.paused || track.ended) void track.play().catch(()=>{});
   else track.pause();
 });
+
+(function(){const a=document.getElementById('demoAudio'), t=document.getElementById('demoSong'), status=document.getElementById('demoMusicStatus');document.querySelectorAll('#demoTracks button[data-demo-song]').forEach(b=>b.addEventListener('click',()=>{status.textContent='';if(a.getAttribute('src')!==b.dataset.demoSong)a.src=b.dataset.demoSong;t.textContent=b.textContent;a.play().catch(()=>{status.textContent='未开始播放，请点一下播放器。';});}));a.addEventListener('error',()=>{status.textContent='音频加载失败，请稍后再试。';});})();
 </script></body></html>
 
 
