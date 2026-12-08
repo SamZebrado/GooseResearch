@@ -25,6 +25,7 @@ Status describes the author's current use, not a quality certification. Public e
 - [`skills/message-priority-hearts/SKILL.md`](skills/message-priority-hearts/SKILL.md) — 用 💙 标日常回复、♥️ 标需要留意的消息；不改变通知或权限。
 - [办实事](skills/deliver-real-work/SKILL.md) — 能做的继续做，真需决定当轮问，到原位置验收。
 - [说人话](skills/objection-with-next-step/SKILL.md) — 把结论、证据和下一步说清楚。
+- [显式措辞](skills/explicit-wording/SKILL.md) — 核事实、想措辞、核读后再发的简短检查。
 - [`research-engineering/`](research-engineering/) — reproducibility, model-fitting, evidence, and scientific-software practice.
 - [长论文的图文排版：先让正文自然流动，再量版面](research-engineering/thesis-figure-pagination.md) — 图注、可读字号与多轮 PDF 复核。
 - [共享算力集群：自动执行和巡检怎么闭环](research-engineering/compute-cluster-patrol.md) — 用虚构的冰月苔藓研究讲调度、迁移、验收与清理。
