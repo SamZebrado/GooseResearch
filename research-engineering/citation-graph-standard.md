@@ -10,6 +10,8 @@
 
 ## 1. 搜索自由，交换格式固定
 
+同一张图可合并多个引擎。每次检索记独立的查询日志；同篇、同边先去重，保留所有独立证据（如 `sources[]`、`evidence[]`），不把数据库不一致或缺记录改写成确定事实。发布时用可再分发的元数据和自制图，不附原图、受限导出或未经许可的 PDF。`histcite-python` 是 [MIT](https://github.com/wanddy/histcite-python/blob/main/LICENSE)；如果分发其代码或实质部分，保留原版权和许可声明。这里只引用方法和链接。
+
 agent 可用 ScholarGPT、OpenAlex、Semantic Scholar、Crossref、PubMed、Zotero、网页搜索或已获准使用的馆藏。不要上传私有全文或项目笔记，不要求统一登录或依赖某个插件。输出三张 UTF-8 CSV 或等价 JSON 数组：
 
 | 文件 | 必填字段 |
