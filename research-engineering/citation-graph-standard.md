@@ -4,7 +4,7 @@
 
 ## 先例与定位
 
-- [HistCite 的原始方法说明](https://doi.org/10.1002/asi.20059)：按时间显示选定语料内的直接引文关系。
+- [HistCite 的原始方法说明](https://doi.org/10.1002/asi.10226)：按时间显示选定语料内的直接引文关系。
 - [wanddy/histcite-python](https://github.com/wanddy/histcite-python)：以 pandas 与 Graphviz 实现 HistCite 的核心功能，README 已列 WoS、CSSCI 和 Scopus 入口。本规范借鉴其时间图和局部被引指标，不声称与 HistCite Pro 是同一软件，也不把通用 JSON 当作该软件的原生输入。
 - [Local Citation Network](https://github.com/LocalCitationNetwork/LocalCitationNetwork.github.io)：已有多来源的局部引文图，支持 OpenAlex、Semantic Scholar、Crossref 等。优先借鉴成熟工具；本规范补的是可跨 agent 交接的数据、边的证据、覆盖标记，以及面向具体研究问题的方法适配度。
 
