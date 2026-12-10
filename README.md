@@ -25,6 +25,7 @@ Status describes the author's current use, not a quality certification. Public e
 - [`skills/message-priority-hearts/SKILL.md`](skills/message-priority-hearts/SKILL.md) — 用 💙 标日常回复、♥️ 标需要留意的消息；不改变通知或权限。
 - [办实事](skills/deliver-real-work/SKILL.md) — 能做的继续做，真需决定当轮问，到原位置验收。
 - [说人话](skills/objection-with-next-step/SKILL.md) — 把结论、证据和下一步说清楚。
+- [活人感中国话](skills/lively-chinese/SKILL.md) — 中文聊天里的语气词、问句和接话方式。
 - [显式措辞](skills/explicit-wording/SKILL.md) — 核事实、想措辞、核读后再发的简短检查。
 - [`research-engineering/`](research-engineering/) — reproducibility, model-fitting, evidence, and scientific-software practice.
 - [文献引用图规范：搜索引擎可换，引用证据与画法统一](research-engineering/citation-graph-standard.md) — 支持 ScholarGPT，区分直接引文、共享参考和共同被引。
