@@ -44,9 +44,9 @@
 <section aria-labelledby="pause-title"><h2 id="pause-title">01 · 停一下，再记一条</h2><p>让呼吸保持自然，留意一下肩膀、脚下和周围。可以感谢自己完成了一小段，也感谢提供帮助的人；没有想写的内容也可以跳过。</p>
 <form id="entry"><label for="topic">学习内容（请只试填虚构内容）</label><input id="topic" maxlength="160" required value="整理外星云朵的三种发光方式"><label for="minutes">实际学习分钟数</label><input id="minutes" type="number" min="0.5" max="480" step="0.5" value="20" required><label for="thanks">觉察与感谢（选填）</label><textarea id="thanks" maxlength="300">谢谢自己认真看完一小节，也谢谢虚构的星际图书员提供示意图。</textarea><button type="submit">记下一条示例弹幕</button><p class="small">请勿在公开演示输入私人记录。本页只使用内存，不读取浏览器已有数据、不上传内容；刷新或关闭即丢失试填内容。</p></form><p id="status" role="status" aria-live="polite"></p></section>
 <section class="forecast-demo" aria-labelledby="forecast-title"><h2 id="forecast-title">目标预计（虚构演示）</h2><p class="small">以下是固定示例，不使用试填记录。剩余专注时间可分段完成。</p><dl><dt>编目珠母月球的晶体</dt><dd>预计完成：任务第 18 日<br>预计还需专注：45 分钟至 1 小时 10 分钟</dd><dt>绘制锦葵星的行星环</dt><dd>预计完成：任务第 21 日<br>预计还需专注：1 小时 25 分钟至 2 小时 5 分钟</dd></dl></section>
-<div class="workspace" id="workspace"><div class="workspace-toolbar"><button id="sidebar-toggle" type="button" class="secondary" aria-controls="date-sidebar" aria-expanded="true">收起日期与导出</button></div><aside id="date-sidebar" aria-label="日期与导出"><h2>日期与导出</h2><label for="day-filter">按日浏览</label><select id="day-filter"><option value="all">全部示例</option></select><p class="small">固定样例没有真实日期；试填按演示时钟分组。</p><button id="export" type="button">导出本次示例 JSON</button><p class="small">仅下载当前内存的全部示例记录，不上传、不持久保存。</p><p id="export-status" role="status"></p></aside><div class="workspace-main"><section aria-labelledby="log-title"><h2 id="log-title">按日浏览</h2><p class="total" id="total"></p><p class="small">只累计填写的学习时长，不把休息算入学习。相同内容可以分多段，条目序号不是实际时间。</p><div id="records"></div><button id="undo" type="button" class="secondary">撤回最后一条试填</button><p class="small">固定的两条虚构样例不会被撤回；试填只用于了解交互。</p></section><section class="full" aria-labelledby="quick-title"><h2 id="quick-title">写一条</h2><p class="small">仅试填虚构内容。支持 **加粗**、换行、Cmd / Ctrl + B 和 Cmd / Ctrl + Enter 记下；普通 Enter 换行，输入法确认不提交。HTML 和链接只显示为文字。输入【或把光标放在【】内，可选本次内存记录里的标签。</p><form id="quick"><label><input id="retro" type="checkbox" style="width:auto"> 补记虚构的过去事件</label><div id="event-fields" hidden><label for="event-date">事件日期（上海）</label><input id="event-date" type="date"><label for="event-time">事件时间（上海）</label><input id="event-time" type="time"></div><label for="draft">示例弹幕</label><textarea id="draft" maxlength="1000" placeholder="【星云阅读】花了25分钟，分清了两种虚构信号。"></textarea><div class="dictation-tools"><button id="dictation" type="button" class="secondary" aria-describedby="dictation-status">语音输入</button><button id="dictation-pack" type="button" class="secondary" hidden>安装中文离线语音包</button></div><p id="dictation-status" class="dictation-note" role="status">仅在设备上识别普通话，结果填入草稿，不会自动记下。</p><div id="tags" aria-label="本次示例标签建议"></div><button id="duration" type="button" class="secondary" hidden>插入 **花了 分钟**</button><button id="bold" type="button" class="secondary">加粗（Cmd / Ctrl + B）</button><button type="submit">记下这条弹幕</button><p id="quick-status" role="status" aria-live="polite"></p></form><p class="small">闭合标签后可选择插入时长，光标停在数字空位，不自动添加。普通“【标签】花了25分钟”与加粗写法同样计时；每条只计首个明确时长，不与上方表单重复提交。没有时长的弹幕也可记录。正文时间取第一次开始输入的上海时间；清空会重置。补记可选事件日期/时间，另加实际开始书写的补记标记。提交时间单独显示，全部仅为本次浏览器演示时钟。</p><p id="tag-totals" class="small"></p></section></div></div>
+<div class="workspace" id="workspace"><div class="workspace-toolbar"><button id="sidebar-toggle" type="button" class="secondary" aria-controls="date-sidebar" aria-expanded="true">收起日期与导出</button></div><aside id="date-sidebar" aria-label="日期与导出"><h2>日期与导出</h2><label for="day-filter">按日浏览</label><select id="day-filter"><option value="all">全部示例</option></select><p class="small">固定样例没有真实日期；试填按演示时钟分组。</p><button id="export" type="button">导出本次示例 JSON</button><p class="small">仅下载当前内存的全部示例记录，不上传、不持久保存。</p><p id="export-status" role="status"></p></aside><div class="workspace-main"><section aria-labelledby="log-title"><h2 id="log-title">按日浏览</h2><p class="total" id="total"></p><p class="small">只累计填写的学习时长，不把休息算入学习。相同内容可以分多段，条目序号不是实际时间。</p><div id="records"></div><button id="undo" type="button" class="secondary">撤回最后一条试填</button><p class="small">固定的两条虚构样例不会被撤回；试填只用于了解交互。</p></section><section class="full" aria-labelledby="quick-title"><h2 id="quick-title">写一条</h2><p class="small">仅试填虚构内容。支持 **加粗**、换行、Cmd / Ctrl + B 和 Cmd / Ctrl + Enter 记下；普通 Enter 换行，输入法确认不提交。HTML 和链接只显示为文字。输入【或把光标放在【】内，可选本次内存记录里的标签。</p><form id="quick"><label><input id="retro" type="checkbox" style="width:auto"> 补记虚构的过去事件</label><div id="event-fields" hidden><label for="event-date">事件日期（上海）</label><input id="event-date" type="date"><label for="event-time">事件时间（上海）</label><input id="event-time" type="time"></div><label for="draft">示例弹幕</label><textarea id="draft" maxlength="1000" placeholder="【星云阅读】花了25分钟，分清了两种虚构信号。"></textarea><div class="dictation-tools"><button id="dictation" type="button" class="secondary" aria-describedby="dictation-status">语音输入</button><button id="dictation-pack" type="button" class="secondary" hidden>安装中文离线语音包</button></div><button id="dictation-local" type="button" class="secondary" aria-describedby="dictation-status" hidden>用本机模型转写</button><p id="dictation-status" class="dictation-note" role="status">仅在设备上识别普通话，结果填入草稿，不会自动记下。使用本机模型时，首次可能需要下载。</p><div id="tags" aria-label="本次示例标签建议"></div><button id="duration" type="button" class="secondary" hidden>插入 **花了 分钟**</button><button id="bold" type="button" class="secondary">加粗（Cmd / Ctrl + B）</button><button type="submit">记下这条弹幕</button><p id="quick-status" role="status" aria-live="polite"></p></form><p class="small">闭合标签后可选择插入时长，光标停在数字空位，不自动添加。普通“【标签】花了25分钟”与加粗写法同样计时；每条只计首个明确时长，不与上方表单重复提交。没有时长的弹幕也可记录。正文时间取第一次开始输入的上海时间；清空会重置。补记可选事件日期/时间，另加实际开始书写的补记标记。提交时间单独显示，全部仅为本次浏览器演示时钟。</p><p id="tag-totals" class="small"></p></section></div></div>
 <section class="full"><h2>03 · 番茄记录：时间与内容分开记</h2><p>先选一个小目标，设一个适合自己的专注时段；结束时记实际分钟数与完成内容，再休息。没做完可以写“待续”，不用为了凑满时长继续硬撑。</p><p>虚构例子：读“外星植物声波”图示 20 分钟 → 停顿、自然呼吸 → 写下“已经分清两类信号，下次看第三类”。弹幕负责回顾与感谢，计时工具负责保留时间段；不要重复相加同一次学习。</p><p><a href="https://samzebrado.github.io/LocalStopWatch/" target="_blank" rel="noopener noreferrer">牛马日历（公开项目名：牛马日记 / LocalStopWatch）↗</a> · <a href="https://github.com/SamZebrado/LocalStopWatch" target="_blank" rel="noopener noreferrer">原项目与说明 ↗</a></p><p class="small">链接由作者公开作品集和项目 README 核对。该项目提供本地计时、备注、分段记录与导出；此处是番茄式记录方法，不声称它具备自动番茄倒计时。这里只放入口，不读取、导入或同步其中的记录。</p></section>
-<section class="full"><h2>把模板用于自己的私人空间</h2><p>下载这个无外部依赖的单文件模板，再自行修改。下载版仍是内存演示，<strong>不会自动保存记录，也没有登录或访问控制</strong>。</p><a class="download" href="index.html" download="learning-pause-template.html">下载单文件模板</a><ol><li>先用虚构内容试用；无需上传真实日记来测试。</li><li>个人使用可从本地文件开始；如部署为网站，先配置并验证身份认证和仅本人访问。随机网址、隐藏链接、公开 GitHub Pages 都不等于私有。</li><li>需要长期记录时，另行实现并验证私有存储、导出和恢复；不要把记录文件、凭据或备份提交进公开仓库。</li></ol><p class="small">这是日常记录的设计模板，不替代心理或医疗支持；呼吸、感谢与休息都可以按自己的舒适程度选择。</p></section>
+<section class="full"><h2>把模板用于自己的私人空间</h2><p>下载这个单文件记录模板，再自行修改。使用本机模型转写时，请打开在线演示，首次可能要下载离线语音模型。下载版仍是内存演示，<strong>不会自动保存记录，也没有登录或访问控制</strong>。</p><a class="download" href="index.html" download="learning-pause-template.html">下载单文件模板</a><ol><li>先用虚构内容试用；无需上传真实日记来测试。</li><li>个人使用可从本地文件开始；如部署为网站，先配置并验证身份认证和仅本人访问。随机网址、隐藏链接、公开 GitHub Pages 都不等于私有。</li><li>需要长期记录时，另行实现并验证私有存储、导出和恢复；不要把记录文件、凭据或备份提交进公开仓库。</li></ol><p class="small">这是日常记录的设计模板，不替代心理或医疗支持；呼吸、感谢与休息都可以按自己的舒适程度选择。</p></section>
 
 </main><script>
 'use strict';
@@ -100,24 +100,188 @@ setSidebar(!matchMedia('(max-width:700px)').matches);
 $('undo').addEventListener('click',()=>{if(entries.length>base.length){entries.pop();render();$('status').textContent='已撤回最后一条试填。';}});render();
 
 
+class LocalDictation {
+    receive;
+    status;
+    failure;
+    stream = null;
+    recorder = null;
+    worker = null;
+    pieces = [];
+    cancelled = false;
+    deadline = null;
+    constructor(receive, status, failure){
+        this.receive = receive;
+        this.status = status;
+        this.failure = failure;
+    }
+    static supported() {
+        return window.isSecureContext && !!navigator.mediaDevices?.getUserMedia && typeof MediaRecorder === "function" && typeof Worker === "function" && typeof AudioContext === "function" && typeof WebAssembly === "object" && /^https?:$/.test(location.protocol);
+    }
+    stopTracks() {
+        this.stream?.getTracks().forEach((t)=>t.stop());
+        this.stream = null;
+    }
+    dispose() {
+        this.cancelled = true;
+        if (this.deadline) clearTimeout(this.deadline);
+        this.deadline = null;
+        this.worker?.terminate();
+        this.worker = null;
+        const r = this.recorder;
+        if (r) {
+            r.ondataavailable = null;
+            r.onstop = null;
+            r.onerror = null;
+            if (r.state !== "inactive") {
+                try {
+                    r.stop();
+                } catch  {}
+            }
+        }
+        this.recorder = null;
+        this.pieces = [];
+        this.stopTracks();
+    }
+    async start() {
+        try {
+            const stream = await navigator.mediaDevices.getUserMedia({
+                audio: {
+                    channelCount: 1,
+                    echoCancellation: true,
+                    noiseSuppression: true
+                }
+            });
+            if (this.cancelled) {
+                stream.getTracks().forEach((t)=>t.stop());
+                return false;
+            }
+            this.stream = stream;
+            const r = this.recorder = new MediaRecorder(stream);
+            r.ondataavailable = (e)=>{
+                if (e.data.size) this.pieces.push(e.data);
+            };
+            r.onerror = ()=>this.report("麦克风录音中断，请再试一次。");
+            r.onstop = ()=>{
+                void this.decode(r.mimeType);
+            };
+            r.start();
+            this.deadline = setTimeout(()=>this.stop(), 25000);
+            return true;
+        } catch (e) {
+            if (!this.cancelled) this.report(e instanceof DOMException && e.name === "NotAllowedError" ? "没有麦克风权限，请在浏览器设置里打开。" : "没有启动麦克风，可以重试或继续手打。");
+            return false;
+        }
+    }
+    stop() {
+        const r = this.recorder;
+        if (this.cancelled || !r || r.state === "inactive") return;
+        if (this.deadline) clearTimeout(this.deadline);
+        this.deadline = null;
+        this.status("录音结束，正在设备上转写…");
+        try {
+            r.stop();
+            this.stopTracks();
+        } catch  {
+            this.report("没能结束录音，请再试一次。");
+        }
+    }
+    report(s) {
+        if (this.cancelled) return;
+        this.dispose();
+        this.failure(s);
+    }
+    async decode(mimeType) {
+        try {
+            this.stopTracks();
+            const raw = new Blob(this.pieces, {
+                type: mimeType
+            });
+            this.pieces = [];
+            if (!raw.size) {
+                this.report("没有录到语音，可以再说一次。");
+                return;
+            }
+            const ctx = new AudioContext();
+            let b;
+            try {
+                b = await ctx.decodeAudioData(await raw.arrayBuffer());
+            } finally{
+                void ctx.close().catch(()=>{});
+            }
+            if (this.cancelled) return;
+            const frames = Math.min(400000, Math.round(b.duration * 16000)), mono = new Float32Array(frames);
+            if (frames < 4000) {
+                this.report("语音太短，可以再说一次。");
+                return;
+            }
+            const channels = Array.from({
+                length: b.numberOfChannels
+            }, (_, i)=>b.getChannelData(i));
+            const step = b.sampleRate / 16000;
+            let energy = 0;
+            for(let i = 0; i < frames; i++){
+                const pos = i * step, j = Math.min(b.length - 1, Math.floor(pos)), frac = pos - j, k = Math.min(j + 1, b.length - 1);
+                for (const ch of channels)mono[i] += (ch[j] + (ch[k] - ch[j]) * frac) / channels.length;
+                energy += mono[i] ** 2;
+            }
+            if (Math.sqrt(energy / frames) < .004) {
+                this.report("没听到清楚的声音，可以再说一次。");
+                return;
+            }
+            const worker = this.worker = new Worker(new URL("./voice/whisper-worker.mjs",document.baseURI), {
+                type: "module"
+            });
+            this.deadline = setTimeout(()=>this.report("本机转写等太久了，可以重试；若是首次使用，请检查语音模型能否下载。"), 180000);
+            worker.onerror = ()=>this.report("本机语音模型未能启动，可以重试或继续手打。");
+            worker.onmessage = ({ data })=>{
+                if (this.cancelled) return;
+                if (data.type === "loading") this.status("首次使用可能需要下载语音模型；音频只留在本机。");
+                if (data.type === "working") this.status("语音模型已就绪，正在本机识别…");
+                if (data.type === "failure") this.report("本机转写没有成功。请检查模型能否下载，或继续手打。");
+                if (data.type === "success") {
+                    const result = typeof data.text === "string" ? data.text.trim() : "";
+                    this.dispose();
+                    if (result) this.receive(result);
+                    else this.failure("没识别出文字，可以再说一次。");
+                }
+            };
+            worker.postMessage({
+                audio: mono
+            }, [
+                mono.buffer
+            ]);
+        } catch  {
+            this.report("录音格式或本机转写未能处理，可以重试或继续手打。");
+        }
+    }
+}
+
+
+
 // Browser on-device Chinese dictation. Never instantiate the network recognition fallback.
 function wireDictation(){
- const draft=$('draft'), button=$('dictation'), pack=$('dictation-pack'), notice=$('dictation-status');
+ const draft=$('draft'), button=$('dictation'), pack=$('dictation-pack'), local=$('dictation-local'), notice=$('dictation-status');
  const Speech=window.SpeechRecognition||window.webkitSpeechRecognition;
  const options={langs:['zh-CN'],processLocally:true};
  let active=null, busy=false;
  const say=text=>{notice.textContent=text;};
- if(!window.isSecureContext||!Speech||!('processLocally' in Speech.prototype)||typeof Speech.available!=='function'){
-  button.disabled=true;say('此浏览器不支持中文离线语音输入。你仍可键入或粘贴草稿。');return;
+ const nativeSupported=window.isSecureContext&&Speech&&('processLocally' in Speech.prototype)&&typeof Speech.available==='function';
+ const modelSupported=LocalDictation.supported();
+ if(!nativeSupported&&!modelSupported){
+  button.disabled=true;say('此环境无法在本机识别语音，仍可手打或粘贴草稿。请在支持的浏览器里打开在线版再试。');return;
  }
+ local.hidden=!modelSupported||!nativeSupported;
+ if(!nativeSupported)say('按下开始录音，最长 25 秒。首次转写可能要下载语音模型；录音不上传。');
+ function snapshot(){return {original:draft.value,start:draft.selectionStart,end:draft.selectionEnd,reported:false};}
  function finish(run){
   if(active!==run)return false;
-  active=null;button.disabled=false;button.textContent='语音输入';return true;
+  active=null;button.disabled=false;button.textContent='语音输入';pack.disabled=local.disabled=false;return true;
  }
  function cancel(){
   const run=active;if(!run)return;
   finish(run);
-  try{run.rec.abort();}catch{}
+  if(run.engine)run.engine.dispose();else{try{run.rec.abort();}catch{}}
   say('已停止语音输入。');
  }
  $('quick').addEventListener('submit',cancel);
@@ -135,25 +299,50 @@ function wireDictation(){
   say(part.length<transcript.length?'已填入草稿；超出字数的部分未插入。':'已填入草稿，可修改后再记下。');
   run.reported=true;
  }
+ function startLocal(){
+  if(busy||active||!modelSupported)return;
+  const run=snapshot();active=run;pack.disabled=local.disabled=true;
+  const fail=text=>{if(finish(run))say(text);};
+  const engine=run.engine=new LocalDictation(text=>{
+   if(active!==run)return;
+   if(composing)say('还在用输入法编辑；为避免打断，未插入这次转写。');
+   else insert(run,text);
+   finish(run);
+  },text=>{
+   if(active!==run)return;
+   run.phase='decoding';button.textContent='取消转写';say(text);
+  },fail);
+  run.phase='permission';button.textContent='取消语音输入';say('等待麦克风权限…');
+  void engine.start().then(ok=>{
+   if(!ok||active!==run)return;
+   run.phase='recording';button.textContent='结束语音输入';say('正在录音，最长 25 秒。录音只留在本机。');
+  });
+ }
+ local.addEventListener('click',startLocal);
  pack.addEventListener('click',async()=>{
   if(busy||active||typeof Speech.install!=='function')return;
-  busy=true;button.disabled=pack.disabled=true;say('正在安装中文离线语音包，此时不会开启麦克风。');
+  busy=true;button.disabled=pack.disabled=local.disabled=true;say('正在安装中文离线语音包，此时不会开启麦克风。');
   try{
    const ok=await Speech.install(options);
    if(ok){pack.hidden=true;say('中文语音包已就绪。点「语音输入」开始。');}
    else say('中文语音包未安装完成。可以重试或改用文字。');
   }catch{say('无法安装中文语音包。可以稍后重试或改用文字。');}
-  finally{busy=false;button.disabled=pack.disabled=false;}
+  finally{busy=false;button.disabled=pack.disabled=local.disabled=false;}
  });
  button.addEventListener('click',async()=>{
   if(busy)return;
   if(active){
+   if(active.engine){
+    if(active.phase==='recording')active.engine.stop();else cancel();
+    return;
+   }
    button.disabled=true; say('正在结束录音…');
    try{active.rec.stop();}catch{cancel();}
    return;
   }
-  const run={original:draft.value,start:draft.selectionStart,end:draft.selectionEnd,reported:false};
-  busy=true;button.disabled=true;pack.hidden=true;
+  if(!nativeSupported){startLocal();return;}
+  const run=snapshot();
+  busy=true;button.disabled=local.disabled=true;pack.hidden=true;
   try{
    const state=await Speech.available(options);
    if(state!=='available'){
@@ -177,11 +366,11 @@ function wireDictation(){
     finish(run);say(errors[event.error]||'语音输入未完成，草稿仍可手动编辑。');
    };
    rec.onend=()=>{if(finish(run)&&!run.reported)say('未识别到文字，可以再试一次。');};
-   active=run;rec.start();button.textContent='结束语音输入';say('正在用中文离线识别，点按钮可结束。');
+   active=run;rec.start();pack.disabled=local.disabled=true;button.textContent='结束语音输入';say('正在用中文离线识别，点按钮可结束。');
   }catch{
    if(active===run)finish(run);
    say('无法开始中文离线识别。你仍可键入或粘贴草稿。');
-  }finally{busy=false;button.disabled=false;}
+  }finally{busy=false;button.disabled=false;if(!active)local.disabled=false;}
  });
 }
 wireDictation();
